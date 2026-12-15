@@ -1,59 +1,169 @@
-# Pokedex
+# 🔴 Pokédex
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.0.
+Aplicação web desenvolvida com Angular e TypeScript para explorar o universo Pokémon, consultar informações detalhadas e organizar uma coleção de favoritos.
 
-## Development server
+O projeto consome dados da PokéAPI e utiliza recursos do Angular para organização de componentes, serviços, navegação e gerenciamento de estado.
 
-To start a local development server, run:
+<p align="center">
+  <img src="https://img.shields.io/badge/Angular-22-DD0031?style=flat&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-6-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/RxJS-7-B7178C?style=flat&logo=reactivex&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/API-Pok%C3%A9API-EF5350?style=flat" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://juliaahartmann.github.io/pokedex/pokemon">
+    <img src="https://img.shields.io/badge/ACESSAR%20APLICA%C3%87%C3%83O-Pok%C3%A9dex-EF5350?style=for-the-badge" />
+  </a>
+</p>
+
+---
+
+## 📌 Sobre o projeto
+
+A Pokédex é uma aplicação web que permite explorar informações sobre diferentes Pokémon por meio da integração com a PokéAPI.
+
+A aplicação possibilita consultar características individuais, visualizar atributos, navegar entre Pokémon e manter uma coleção pessoal de favoritos.
+
+## ⚙️ Funcionalidades
+
+### 🔴 1. Listagem de Pokémon
+
+- Consulta e exibição de Pokémon disponibilizados pela PokéAPI.
+- Visualização de nome, imagem e tipos.
+- Acesso aos detalhes individuais.
+
+### 🔎 2. Detalhes do Pokémon
+
+- Visualização de informações individuais.
+- Consulta de tipos e habilidades.
+- Exibição de altura e peso.
+- Visualização de atributos como HP, ataque e defesa.
+- Exibição da imagem oficial.
+- Reprodução de áudio quando disponível.
+
+### ⭐ 3. Favoritos
+
+- Adicionar Pokémon aos favoritos.
+- Remover Pokémon da lista de favoritos.
+- Persistência dos favoritos no navegador utilizando LocalStorage.
+
+### 🔄 4. Navegação
+
+- Navegação entre a listagem e os detalhes.
+- Acesso ao Pokémon anterior e próximo a partir da tela de detalhes.
+
+---
+
+## 📋 Resumo das funcionalidades
+
+| Módulo | Principais funcionalidades |
+|---|---|
+| 🔴 Listagem | Consulta e visualização de Pokémon |
+| 🔎 Detalhes | Tipos, habilidades, atributos, altura e peso |
+| ⭐ Favoritos | Adicionar, remover e persistir favoritos |
+| 🔄 Navegação | Acesso aos detalhes e navegação entre Pokémon |
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+| Categoria | Tecnologias |
+|---|---|
+| Linguagem | TypeScript |
+| Framework | Angular |
+| Programação reativa | RxJS |
+| Interface | HTML, CSS e Bootstrap 5 |
+| Ícones | Bootstrap Icons |
+| API | PokéAPI |
+| Persistência local | LocalStorage |
+| Testes | Vitest |
+| Ferramentas | Angular CLI, npm e Prettier |
+
+---
+
+## 🧩 Implementação
+
+O projeto utiliza recursos do Angular para organizar a aplicação e facilitar sua manutenção:
+
+- **Componentes standalone:** organização das funcionalidades em componentes independentes.
+- **Angular Router:** gerenciamento da navegação entre páginas.
+- **Lazy Loading:** carregamento sob demanda.
+- **Services:** centralização das operações de acesso aos dados.
+- **Angular Signals:** gerenciamento de estado reativo.
+- **RxJS:** composição e transformação de operações assíncronas.
+- **Injeção de dependências:** organização e utilização dos serviços.
+
+---
+
+## 🌐 API utilizada
+
+Os dados dos Pokémon são obtidos por meio da [PokéAPI](https://pokeapi.co/), uma API pública que disponibiliza informações sobre o universo Pokémon.
+
+---
+
+## ▶️ Como executar localmente
+
+### Pré-requisitos
+
+- Node.js
+- npm
+
+### Instalação
+
+**1. Clone o repositório**
 
 ```bash
-ng serve
+git clone https://github.com/JuliaaHartmann/pokedex.git
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+**2. Acesse a pasta do projeto**
 
 ```bash
-ng generate component component-name
+cd pokedex
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+**3. Instale as dependências**
 
 ```bash
-ng generate --help
+npm install
 ```
 
-## Building
-
-To build the project run:
+**4. Execute a aplicação**
 
 ```bash
-ng build
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+A aplicação ficará disponível em:
 
-## Running unit tests
+```text
+http://localhost:4200/
+```
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### Build
+
+Para gerar a versão de produção:
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
+### Testes
 
-For end-to-end (e2e) testing, run:
+Para executar os testes automatizados:
 
 ```bash
-ng e2e
+npm test
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 👩‍💻 Autoria
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+**Júlia Hartmann**
+
+GitHub: [@JuliaaHartmann](https://github.com/JuliaaHartmann)
